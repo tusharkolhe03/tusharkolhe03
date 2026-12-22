@@ -82,16 +82,17 @@ Currently a **Junior Software Engineer at Skylith Infotech**, working on a UPI-b
 
 ---
 
+### 📊 GitHub stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=tusharkolhe03&show_icons=true&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tusharkolhe03&layout=compact&hide_border=true)
+
+![Streak](https://streak-stats.demolab.com?user=tusharkolhe03&hide_border=true)
+
+---
+
 ### 📫 Get in touch
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tushar-kolhe.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tushar-kolhe7707)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tusharkolhe03@gmail.com)
-
-<!--
-GitHub stats cards — switch these on once your contribution graph has a few
-months of steady commits in it. Delete these two comment markers to enable.
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=tusharkolhe03&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tusharkolhe03&layout=compact&hide_border=true)
--->
